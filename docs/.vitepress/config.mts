@@ -31,6 +31,11 @@ function firstHeading(path: string): string | undefined {
 export default defineConfig({
   title: "Arcanum",
   description: "Arcanum framework documentation",
+  // This is a GitHub Pages PROJECT page (vanwaaijproductions.github.io/
+  // arcanum-docs/), not an org root page — every asset/link is served
+  // under that subpath. Drop this back to "/" the day a custom domain
+  // (arcanum-web.com or similar) serves the site from its own root.
+  base: "/arcanum-docs/",
   cleanUrls: true,
   lastUpdated: true,
 
